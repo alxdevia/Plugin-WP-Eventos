@@ -1,0 +1,160 @@
+﻿.reu-plugin-guide {
+    background: linear-gradient(120deg, #f8fafc 60%, #e9f4fa 100%);
+    border-left: 5px solid #2563eb;
+    padding: 24px 32px;
+    margin: 28px 0 34px 0;
+    border-radius: 14px;
+    box-shadow: 0 2px 14px 0 rgba(24,48,100,0.04);
+    font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+}
+.reu-plugin-guide h2 {
+    margin-top: 0;
+    color: #1557b2;
+    font-size: 23px;
+    font-weight: 700;
+}
+.reu-plugin-guide .reu-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 36px;
+    margin-top: 10px;
+}
+.reu-plugin-guide .reu-col {
+    flex: 1 1 300px;
+    min-width: 260px;
+}
+.reu-plugin-guide ol {
+    padding-left: 22px;
+    margin: 10px 0 22px 0;
+}
+.reu-plugin-guide li {
+    margin-bottom: 8px;
+}
+.reu-plugin-guide code {
+    background: #e1eafe;
+    color: #222e4c;
+    padding: 2px 8px;
+    border-radius: 5px;
+    font-size: 95%;
+}
+.reu-plugin-guide .reu-tip {
+    background: #e0ffe5;
+    border-left: 4px solid #26c184;
+    padding: 9px 15px;
+    margin-top: 8px;
+    border-radius: 6px;
+    color: #246b37;
+    font-size: 15px;
+}
+.reu-plugin-guide .reu-icons {
+    font-size: 18px;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+.reu-plugin-guide a {
+    color: #2563eb;
+    text-decoration: underline;
+}
+.reu-plugin-guide .reu-steps {
+    background: #f6faff;
+    border-radius: 7px;
+    padding: 12px 18px;
+    margin-top: 16px;
+    margin-bottom: 14px;
+    border: 1px solid #e1eafe;
+}
+.reu-plugin-guide .reu-img {
+    max-width: 260px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px 0 rgba(20,48,70,0.09);
+    margin: 10px 0 0 0;
+    display: block;
+}
+@media (max-width: 800px) {
+    .reu-plugin-guide .reu-flex { flex-direction: column; gap: 8px; }
+    .reu-plugin-guide .reu-col { min-width: 90vw; }
+}
+
+/* NUEVO: Tablas de eventos: todas las columnas con ellipsis y tooltip */
+#tabla_eventos th,
+#tabla_eventos td {
+    max-width: none;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: initial;
+    vertical-align: middle;
+    font-size: 15px;
+    word-break: break-word;
+}
+#tabla_eventos th {
+    white-space: nowrap;
+    word-break: normal;
+}
+/* Ajuste para filas (opcional, mejora el contraste) 
+#tabla_eventos tr:nth-child(even) td {
+    background: #f7fafd;
+}*/
+#tabla_eventos th {
+    background: #e1eafe;
+    color: #183764;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+    word-break: normal;
+}
+#tabla_eventos {
+    border-radius: 12px;
+    overflow: hidden;
+    font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+}
+
+/* Contenedores utilitarios */
+.reu-checkbox-cols { margin:10px 0; padding:7px 16px; background:#f8fafc; border-radius:7px; }
+.reu-checkbox-cols label { margin-right:12px; }
+.reu-actions-row { margin-top:10px; }
+
+/* Paginacin/tablenav reutilizable */
+.tablenav { overflow:hidden; margin:12px 0; padding:6px 0; border-top:1px solid #e5e7eb; }
+.tablenav .tablenav-info { float:left; margin:8px 10px; color:#374151; font-size:13px; }
+.tablenav .tablenav-pages { float:right; display:flex; align-items:center; gap:6px; }
+.tablenav .tablenav-pages a { padding:2px 8px; border:1px solid #e5e7eb; border-radius:4px; text-decoration:none; color:#2271b1; background:#fff; }
+.tablenav .tablenav-pages a:hover { background:#f3f4f6; }
+.tablenav .tablenav-pages .current { padding:2px 8px; border:1px solid #2271b1; background:#2271b1; color:#fff; border-radius:4px; }
+.tablenav .tablenav-pages .dots { color:#6b7280; padding:0 4px; }
+
+/* Extras filtros */
+.reu-extra-filters { margin:10px 0; display:none; }
+
+/* Separacin para botn de exportar CSV en ambas vistas */
+#exportar_csv_bruto, #exportar_csv_agrupada { margin: 0 0 1em 0; display: inline-block; }
+
+/* Espaciado entre botones de acciones en formularios de filtros */
+.reu-filter-form .button + .button,
+.reu-filter-form .button-primary + .button,
+.reu-filter-form .button + .button-primary {
+    margin-left: 6px;
+}
+
+/* Columnas que deben permitir varias lneas (lista de pasos) */
+.col-steps {
+    white-space: normal !important;
+    text-overflow: clip !important;
+    overflow: visible !important;
+    max-width: none;
+}
+
+#tabla_eventos th.col-selector { white-space: nowrap; }
+#tabla_eventos td.col-selector { min-width: 200px; }
+#tabla_eventos th.col-tipo,
+#tabla_eventos td.col-tipo { min-width: 120px; white-space: nowrap; }
+#tabla_eventos th.col-nombre-etiqueta,
+#tabla_eventos td.col-nombre-etiqueta { min-width: 250px; }
+#tabla_eventos th.col-fuente,
+#tabla_eventos td.col-fuente { min-width: 100px; white-space: normal; }
+#tabla_eventos th.col-dispositivo,
+#tabla_eventos td.col-dispositivo { min-width: 80px; white-space: nowrap; text-transform: lowercase; }
+#tabla_eventos th.col-pagina,
+#tabla_eventos td.col-pagina { min-width: 200px; }
+#tabla_eventos th.col-telefono,
+#tabla_eventos td.col-telefono { min-width: 120px; white-space: normal; }
+
